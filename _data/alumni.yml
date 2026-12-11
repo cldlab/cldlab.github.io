@@ -1,0 +1,18 @@
+# CoLD Lab alumni. Entries appear on the Members page in this order (put the most recent at the top).
+# Fields:
+#   name      (required)
+#   lab_role  role while in the lab, e.g. "Lab Manager", "Undergraduate RA", "Postdoctoral Fellow"
+#   years     time in the lab, e.g. "2025–2027"
+#   now       current position; leave out if unknown
+#   website   optional; makes the name a link
+
+- name: Irene Zheng
+  lab_role: Undergraduate research assistant
+  years: 2025–2026
+  #now: PhD student, Psychology, University of Example
+  #website: https://example.com
+
+- name: Jeffery Uwukhor-Ikele
+  lab_role: Undergraduate research assistant
+  years: 2026
+  #now: Data Analyst, Example Health

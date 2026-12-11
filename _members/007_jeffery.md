@@ -1,7 +1,7 @@
 ---
 name: Jeffery Uwukhor-Ikele
 startdate: 2026-04-01
-enddate:
+enddate: 2026-12-10
 image: /static/img/members/jeffery.jpg #365 x 365 pixels, 72 dpi, JPG
 altimage: /static/img/members/jeffery.jpg #365 x 365 pixels, 72 dpi, JPG
 position: Undergraduate research assistant

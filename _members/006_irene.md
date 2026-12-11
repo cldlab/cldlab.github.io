@@ -1,7 +1,7 @@
 ---
 name: Irene Zheng 
 startdate: 2025-11-10
-enddate:
+enddate: 2026-12-10
 image: /static/img/members/irene.jpg #365 x 365 pixels, 72 dpi, JPG
 altimage: /static/img/members/irene.jpg #365 x 365 pixels, 72 dpi, JPG
 position: Undergraduate research assistant
