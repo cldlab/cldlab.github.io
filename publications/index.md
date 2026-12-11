@@ -12,7 +12,9 @@ group: publications
 ## Preprints
 ----
 
-Nussenbaum, K.\*, Hamling, H.\*, Zhu, H., Kerbl, L., Washington, L., & Hartley, C.A. Heightened adaptability to environmental volatility in adolescence. [preprint.](https://osf.io/preprints/psyarxiv/4kyxp_v1) [data & code.](https://osf.io/7vbnd/overview)
+Nussenbaum, K.\*, Hamling, H.\*, Zhu, H., Kerbl, L., Washington, L., & Hartley, C.A. (in press.) Heightened responsivity to environmental volatility in adolescence. *Developmental Cognitive Neuroscience.* [preprint.](https://www.psyarxiv.org/preprint/4kyxp/v2) [data & code.](https://github.com/katenuss/volatility)
+
+Binz, M. et al. Post-training makes large language models less human-like. [preprint.](https://arxiv.org/abs/2605.07632) 
 
 ----
 ## Journal Articles
