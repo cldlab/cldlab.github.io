@@ -22,6 +22,7 @@ Binz, M. et al. Post-training makes large language models less human-like. [prep
 
 Nussenbaum, K.\*, Hamling, H.\*, Zhu, H., Kerbl, L., Washington, L., & Hartley, C.A. (2027). Heightened responsivity to environmental volatility in adolescence. *Developmental Cognitive Neuroscience.* [pdf.](/static/papers/Nussenbaum_2027_DCN.pdf) [data & code.](https://github.com/katenuss/volatility)
 
+----
 #### 2026
 Nussenbaum, K., Kahn, A.E., Zhang, A., Daw, N.D., & Hartley, C.A. (2026). Developmental change in structure learning reflects a shift from recency-based to relational prediction. *Developmental Science.* [pdf.](/static/papers/Nussenbaum_2026_DevSci.pdf) [data & code.](https://osf.io/6zwe2/)
 
